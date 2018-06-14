@@ -9,8 +9,12 @@ rsync -avz --exclude-from '/home1/irteam/logs/config/pattern.txt' 'irteam@remote
 ```
 
 ### Filebeat, Logstash 
-1. Filebeat 실행 
+1. Filebeat 실행
+ - config에 등록된 경로에 input file & output Logstash
 2. Logstash 실행 
+ - filebeat로 부터 받은 row Data input
+ - row data filter
+ - output DB table insert
 
   ##### Log Data exam - one row
     * YYYY-MM-DD 16:41:45 [text] INFO  query - exam_text .. 중략 .. A=A, B=B
@@ -22,4 +26,7 @@ rsync -avz --exclude-from '/home1/irteam/logs/config/pattern.txt' 'irteam@remote
   - /localDir/logs/logstash-plan.log
 
 ### crontab batch job
-1. 각각 Job 등록 및 실행
+- DB table에 insert 된 data를 가지고 job 실행
+
+### API server
+- Request가 오면 DB에 있는 Data를 가지고 select, Response
