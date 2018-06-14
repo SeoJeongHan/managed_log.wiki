@@ -27,3 +27,4 @@ rsync -avz --exclude-from '/home1/irteam/logs/config/pattern.txt' 'irteam@remote
 
 ### crontab batch job
 - DB table에 insert 된 data를 가지고 job 실행
+- java -jar -Dspring.profiles.active=dev | beta | real /xxx/xxx/deploy/xxx/batch-0.0.1-SNAPSHOT.jar --spring.batch.job.names=xxxJob
