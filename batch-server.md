@@ -27,6 +27,3 @@ rsync -avz --exclude-from '/home1/irteam/logs/config/pattern.txt' 'irteam@remote
 
 ### crontab batch job
 - DB table에 insert 된 data를 가지고 job 실행
-
-### API server
-- Request가 오면 DB에 있는 Data를 가지고 select, Response
