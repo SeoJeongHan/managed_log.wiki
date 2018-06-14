@@ -1,1 +1,4 @@
-Welcome to the managed_log wiki!
+## Parsing Log file data using a batch server
+
+### Logstash & Filebeat
+### Springboot batch
